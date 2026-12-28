@@ -1,30 +1,30 @@
 [
  {
-  "uid": "urn:sha1:4fdf32860695db0d995acacff4ea4b819587bd05",
+  "uid": "urn:sha1:4c4bccf0b5424e1ca9481247ed9a6dab08c5c0ca",
   "updateDate": "2026-12-28T11:00:00.0Z",
-  "titleText": "Alerta sobre Inteligência Artificial",
-  "mainText": "Geoffrey Hinton considera que a humanidade corre riscos significativos se não conseguir controlar o desenvolvimento da Inteligência Artificial. Conhecido como o padrinho da tecnologia, o investigador identifica ameaças como ciberataques, desemprego em larga escala e sistemas superinteligentes fora de controlo humano.",
+  "titleText": "Riscos da Inteligência Artificial",
+  "mainText": "O conhecido especialista Geoffrey Hinton considera que a humanidade corre riscos significativos se não conseguir controlar o desenvolvimento da Inteligência Artificial. Entre as principais ameaças identificadas pelo investigador encontram-se os ciberataques, o desemprego em larga escala e a possibilidade de os sistemas perderem o controlo humano.",
   "redirectionUrl": "https://pplware.sapo.pt/inteligencia-artificial/momento-chernobyl-padrinho-da-ia-diz-que-sera-preciso-uma-catastrofe-para-acordar-o-mundo/"
  },
  {
-  "uid": "urn:sha1:55b8fb671e55dd36ea2025107a512cb31a3d0594",
-  "updateDate": "2026-12-28T10:30:00.0Z",
-  "titleText": "Possível regresso do Toyota Previa",
-  "mainText": "Um teaser publicado pela GAC Toyota recupera a silhueta do histórico monovolume e alimenta a possibilidade de um regresso elétrico. O registo da marca Estima em vários mercados reforça a especulação, embora ainda não exista qualquer confirmação oficial por parte da marca.",
-  "redirectionUrl": "https://pplware.sapo.pt/motores/lembra-se-do-toyota-previa-monovolume-pode-regressar-eletrico/"
- },
- {
-  "uid": "urn:sha1:0b5a241800e539f09bf5cce6f092f481803ece21",
-  "updateDate": "2026-12-28T10:00:00.0Z",
-  "titleText": "Falha de segurança crítica no Windows 11",
-  "mainText": "A Microsoft confirmou uma nova falha de segurança que afeta o Windows 11 e o Windows Server sem atualização disponível. O problema no protocolo permite a um atacante aceder, alterar ou apagar dados sem ter uma conta própria.",
-  "redirectionUrl": "https://pplware.sapo.pt/informacao/banco-pode-cobrar-comissoes-numa-conta-parada-ou-sem-dinheiro/"
- },
- {
-  "uid": "urn:sha1:8a42855b723ce09c7a61a4f7e613dd575691ea1d",
+  "uid": "urn:sha1:5dce00a22706a6388b301bcbc7525e14f3ebec2a",
   "updateDate": "2026-12-28T09:30:51.0Z",
-  "titleText": "Novo sensor na pele para músculos",
-  "mainText": "Investigadores desenvolveram um sensor fino e de baixo consumo capaz de acompanhar o comportamento dos músculos durante o movimento. A tecnologia utiliza a miografia de impedância elétrica para ajudar a tornar exoesqueletos, próteses e roupa desportiva mais inteligentes.",
+  "titleText": "Ecrãs táteis em automóveis",
+  "mainText": "A Volvo realizou um estudo sobre o impacto dos ecrãs gigantes nos tabliers dos automóveis modernos e os resultados vieram contradizer o senso comum. A marca analisou a utilização destes equipamentos táteis para perceber se provocam de facto uma maior distração nos condutores durante a condução.",
   "redirectionUrl": "https://pplware.sapo.pt/motores/ecras-gigantes-nos-carros-nao-distraem-mais-volvo-fez-contas-e-resultado-surpreende/"
+ },
+ {
+  "uid": "urn:sha1:22f4ef1d4dc0ecbeff4498e73aea6ad8cd5eda48",
+  "updateDate": "2026-12-28T09:00:00.0Z",
+  "titleText": "Novo recurso no Android 18",
+  "mainText": "As linhas de código descobertas no Android 18 revelam uma nova funcionalidade chamada Fast Switch, desenvolvida pela Google. Esta solução prática pretende permitir que um único número de telemóvel possa ser utilizado alternadamente em dois equipamentos diferentes.",
+  "redirectionUrl": "https://pplware.sapo.pt/smartphones-tablets/android/android-18-fast-switch-mesmo-numero-dois-telemoveis/"
+ },
+ {
+  "uid": "urn:sha1:167d5064690090c23e7e20b60a66b9f209c6ba0f",
+  "updateDate": "2026-12-28T07:00:00.0Z",
+  "titleText": "Falha de segurança no Windows 11",
+  "mainText": "A Microsoft confirmou uma falha de segurança crítica que afeta o Windows 11 e o Windows Server, continuando o problema sem atualização disponível. A vulnerabilidade permite que um atacante consiga aceder, alterar ou apagar dados no sistema sem necessitar de uma conta própria.",
+  "redirectionUrl": "https://pplware.sapo.pt/microsoft/windows/falha-critica-windows-11-smb-cve-2026-126983/"
  }
 ]

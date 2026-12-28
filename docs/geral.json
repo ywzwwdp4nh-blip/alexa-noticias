@@ -1,30 +1,37 @@
 [
  {
-  "uid": "urn:sha1:00c29a6904825c61e71c4189af2ec4dfcdf99ede",
-  "updateDate": "2026-12-28T11:25:05.0Z",
-  "titleText": "Ataque dos EUA a Cuba",
-  "mainText": "Os Estados Unidos lançaram um ataque de precisão contra instalações militares no porto de Havana. O presidente norte-americano afirmou que a operação foi um sucesso e garantiu que não planeia novos ataques.",
-  "redirectionUrl": "https://www.rtp.pt/noticias/mundo/eua-lancam-ataque-de-precisao-contra-cuba_e1788000"
+  "uid": "urn:sha1:8eb81130219d178f40f7763f510953d137e9f08f",
+  "updateDate": "2026-12-28T11:28:38.0Z",
+  "titleText": "Taxas Euribor",
+  "mainText": "A taxa Euribor registou subidas nos prazos a três, seis e a 12 meses. O aumento foi verificado em comparação com os valores que tinham sido registados no final da última semana.",
+  "redirectionUrl": "https://www.rtp.pt/noticias/economia/euribor-sobe-a-tres-a-seis-e-a-12-meses_n1788053"
  },
  {
-  "uid": "urn:sha1:72af1ffe769b9d40044a0ff6f686087903dd6942",
-  "updateDate": "2026-12-28T10:57:09.0Z",
-  "titleText": "Política ambiental em Portugal",
-  "mainText": "A associação ambientalista ZERO salienta que Portugal continua a falhar em áreas fundamentais da política ambiental. A organização acrescenta que, apesar de alguns passos positivos dados em dois mil e vinte e seis, deixou prioridades apontadas para dois mil e vinte e sete.",
-  "redirectionUrl": "https://www.rtp.pt/noticias/pais/zero-salienta-que-portugal-continua-a-falhar-na-politica-ambiental-e-deixa-prioridades-para-2027_n1787476"
+  "uid": "urn:sha1:98a404aceda50eb1a8d83b4e3801fd778a2a300f",
+  "updateDate": "2026-12-28T11:26:05.0Z",
+  "titleText": "Greve em Lisboa",
+  "mainText": "Os trabalhadores da higiene urbana da Câmara de Lisboa iniciaram hoje um novo período de greve. A paralisação vai prolongar-se até quinta-feira, afetando a recolha de lixo na cidade.",
+  "redirectionUrl": "https://www.rtp.pt/noticias/pais/trabalhadores-da-higiene-urbana-em-lisboa-voltam-a-cumprir-nova-greve-ate-ao-final-do-ano_n1788060"
  },
  {
-  "uid": "urn:sha1:a9c411f306bc46734b4f2479c890fe54191c456a",
+  "uid": "urn:sha1:a5389697e671e006e1d09a9217365c25efaa0ca0",
   "updateDate": "2026-12-28T10:32:31.0Z",
-  "titleText": "Novo presidente da Sérvia",
-  "mainText": "O professor Radomir Saicic conquistou a Presidência da Sérvia com mais de oitenta por cento dos votos. A vitória foi apoiada pelo movimento estudantil que afastou do poder o partido de Aleksandar Vucic, terminando catorze anos de domínio do antigo líder.",
+  "titleText": "Presidência da Sérvia",
+  "mainText": "O professor Radomir Saicic venceu a Presidência da Sérvia com mais de 80 por cento dos votos. A vitória surge com o apoio do movimento estudantil que afastou do poder o partido de Aleksandar Vucic.",
   "redirectionUrl": "https://www.rtp.pt/noticias/mundo/professor-conquista-presidencia-da-servia-com-mais-de-80-dos-votos_n1788044"
+ },
+ {
+  "uid": "urn:sha1:348108c43a545fd225961fd77cf207cc027fd7fb",
+  "updateDate": "2026-12-28T09:57:56.0Z",
+  "titleText": "Ataques a Cuba",
+  "mainText": "Os Estados Unidos realizaram um ataque de precisão contra instalações militares no porto de Havana. O presidente Donald Trump garantiu que já não planeia novos ataques e que contactou as autoridades cubanas.",
+  "redirectionUrl": "https://www.rtp.pt/noticias/mundo/trump-afasta-novos-ataques-e-diz-que-falou-com-autoridades-cubanas_n1788034"
  },
  {
   "uid": "urn:sha1:208d6934c81edbd82088d5195e0c2c9c70c85c37",
   "updateDate": "2026-12-28T09:09:14.0Z",
   "titleText": "Sinistralidade rodoviária",
-  "mainText": "Quinze pessoas morreram nas estradas durante a primeira fase da operação de Natal e Ano Novo. O número representa mais três vítimas mortais do que no período homólogo do ano passado, segundo a Autoridade Nacional de Segurança Rodoviária.",
+  "mainText": "Quinze pessoas perderam a vida nas estradas portuguesas durante os primeiros dez dias da operação de Natal e Ano Novo. O número representa mais três vítimas mortais do que no período homólogo anterior.",
   "redirectionUrl": "https://www.rtp.pt/noticias/economia/quinze-pessoas-morreram-nas-estradas-em-10-dias-de-operacao-natal-e-ano-novo_n1788028"
  }
 ]
