@@ -1,30 +1,23 @@
 [
  {
-  "uid": "urn:sha1:4c4bccf0b5424e1ca9481247ed9a6dab08c5c0ca",
-  "updateDate": "2026-12-28T11:00:00.0Z",
-  "titleText": "Riscos da Inteligência Artificial",
-  "mainText": "O conhecido especialista Geoffrey Hinton considera que a humanidade corre riscos significativos se não conseguir controlar o desenvolvimento da Inteligência Artificial. Entre as principais ameaças identificadas pelo investigador encontram-se os ciberataques, o desemprego em larga escala e a possibilidade de os sistemas perderem o controlo humano.",
-  "redirectionUrl": "https://pplware.sapo.pt/inteligencia-artificial/momento-chernobyl-padrinho-da-ia-diz-que-sera-preciso-uma-catastrofe-para-acordar-o-mundo/"
+  "uid": "urn:sha1:cee87c7f02a606706fdfe67ee4ad01253b74870f",
+  "updateDate": "2026-12-28T19:33:06.0Z",
+  "titleText": "Riscos dos óculos inteligentes",
+  "mainText": "A Comissão Nacional de Proteção de Dados veio alertar para os riscos associados aos óculos inteligentes. Os dispositivos estão a tornar-se mais populares, mas a sua utilização levanta questões importantes ao nível da privacidade e da proteção de dados pessoais.",
+  "redirectionUrl": "https://pplware.sapo.pt/informacao/cnpd-alerta-para-os-riscos-dos-oculos-inteligentes-e-para-a-gravacao-sem-consentimento/"
  },
  {
-  "uid": "urn:sha1:5dce00a22706a6388b301bcbc7525e14f3ebec2a",
-  "updateDate": "2026-12-28T09:30:51.0Z",
-  "titleText": "Ecrãs táteis em automóveis",
-  "mainText": "A Volvo realizou um estudo sobre o impacto dos ecrãs gigantes nos tabliers dos automóveis modernos e os resultados vieram contradizer o senso comum. A marca analisou a utilização destes equipamentos táteis para perceber se provocam de facto uma maior distração nos condutores durante a condução.",
-  "redirectionUrl": "https://pplware.sapo.pt/motores/ecras-gigantes-nos-carros-nao-distraem-mais-volvo-fez-contas-e-resultado-surpreende/"
+  "uid": "urn:sha1:311883aaf55ebfd62a9c0793ac78e303e86c07de",
+  "updateDate": "2026-12-28T16:30:00.0Z",
+  "titleText": "Triagem no SNS 24 por IA",
+  "mainText": "O Serviço Nacional de Saúde disponibiliza uma nova triagem digital baseada em inteligência artificial. Os utentes podem responder a perguntas numa conversa escrita com uma assistente digital para avaliar sintomas de doença aguda. Esta funcionalidade pretende evitar a necessidade de aguardar pelo atendimento telefónico.",
+  "redirectionUrl": "https://pplware.sapo.pt/internet/sns-24-ja-permite-fazer-a-triagem-de-sintomas-atraves-de-inteligencia-artificial/"
  },
  {
-  "uid": "urn:sha1:22f4ef1d4dc0ecbeff4498e73aea6ad8cd5eda48",
-  "updateDate": "2026-12-28T09:00:00.0Z",
-  "titleText": "Novo recurso no Android 18",
-  "mainText": "As linhas de código descobertas no Android 18 revelam uma nova funcionalidade chamada Fast Switch, desenvolvida pela Google. Esta solução prática pretende permitir que um único número de telemóvel possa ser utilizado alternadamente em dois equipamentos diferentes.",
-  "redirectionUrl": "https://pplware.sapo.pt/smartphones-tablets/android/android-18-fast-switch-mesmo-numero-dois-telemoveis/"
- },
- {
-  "uid": "urn:sha1:167d5064690090c23e7e20b60a66b9f209c6ba0f",
-  "updateDate": "2026-12-28T07:00:00.0Z",
-  "titleText": "Falha de segurança no Windows 11",
-  "mainText": "A Microsoft confirmou uma falha de segurança crítica que afeta o Windows 11 e o Windows Server, continuando o problema sem atualização disponível. A vulnerabilidade permite que um atacante consiga aceder, alterar ou apagar dados no sistema sem necessitar de uma conta própria.",
-  "redirectionUrl": "https://pplware.sapo.pt/microsoft/windows/falha-critica-windows-11-smb-cve-2026-126983/"
+  "uid": "urn:sha1:032e4c77d0ac3c22980418773647ca5af3343f0e",
+  "updateDate": "2026-12-28T15:23:38.0Z",
+  "titleText": "Incidente no Automóvel Online",
+  "mainText": "A plataforma Automóvel Online foi afetada por um incidente de segurança informática. A situação, gerida pelo Instituto dos Registos e do Notariado, foi detetada e deixou os utilizadores impossibilitados de recorrer normalmente ao serviço.",
+  "redirectionUrl": "https://pplware.sapo.pt/informacao/plataforma-automovel-online-do-estado-alvo-de-incidente-de-seguranca/"
  }
 ]
