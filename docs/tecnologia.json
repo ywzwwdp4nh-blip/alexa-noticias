@@ -1,23 +1,30 @@
 [
  {
-  "uid": "urn:sha1:cee87c7f02a606706fdfe67ee4ad01253b74870f",
-  "updateDate": "2026-12-28T19:33:06.0Z",
-  "titleText": "Riscos dos óculos inteligentes",
-  "mainText": "A Comissão Nacional de Proteção de Dados veio alertar para os riscos associados aos óculos inteligentes. Os dispositivos estão a tornar-se mais populares, mas a sua utilização levanta questões importantes ao nível da privacidade e da proteção de dados pessoais.",
-  "redirectionUrl": "https://pplware.sapo.pt/informacao/cnpd-alerta-para-os-riscos-dos-oculos-inteligentes-e-para-a-gravacao-sem-consentimento/"
+  "uid": "urn:sha1:06381e4f039fe5d3ab0275daff2597e44270ef13",
+  "updateDate": "2026-12-29T13:00:00.0Z",
+  "titleText": "Novo simulador para o Imposto Único de Circulação",
+  "mainText": "O calendário do Imposto Único de Circulação vai sofrer alterações a partir de janeiro de 2027. Para ajudar os condutores a antecipar os custos, foi lançada uma aplicação portuguesa com um simulador que calcula o valor e a data de pagamento.",
+  "redirectionUrl": "https://pplware.sapo.pt/motores/iuc-vai-mudar-em-2027-este-simulador-diz-lhe-quanto-e-quando-tem-de-pagar/"
  },
  {
-  "uid": "urn:sha1:311883aaf55ebfd62a9c0793ac78e303e86c07de",
-  "updateDate": "2026-12-28T16:30:00.0Z",
-  "titleText": "Triagem no SNS 24 por IA",
-  "mainText": "O Serviço Nacional de Saúde disponibiliza uma nova triagem digital baseada em inteligência artificial. Os utentes podem responder a perguntas numa conversa escrita com uma assistente digital para avaliar sintomas de doença aguda. Esta funcionalidade pretende evitar a necessidade de aguardar pelo atendimento telefónico.",
-  "redirectionUrl": "https://pplware.sapo.pt/internet/sns-24-ja-permite-fazer-a-triagem-de-sintomas-atraves-de-inteligencia-artificial/"
+  "uid": "urn:sha1:f92341f1362b024bf16d22bc34dbfc7ec5cf99c4",
+  "updateDate": "2026-12-29T11:00:33.0Z",
+  "titleText": "Anthropic remove módulo de espionagem do Claude",
+  "mainText": "A Anthropic retirou da aplicação de ambiente de trabalho do Claude um módulo que recolhia dados dos computadores dos utilizadores. A funcionalidade oculta gerou forte polémica ao vasculhar o sistema operativo para obter informações técnicas sem o consentimento prévio.",
+  "redirectionUrl": "https://pplware.sapo.pt/internet/seguranca/claude-desktop-modulo-oculto-umber-finch-espiar-computador-anthropic/"
  },
  {
-  "uid": "urn:sha1:032e4c77d0ac3c22980418773647ca5af3343f0e",
-  "updateDate": "2026-12-28T15:23:38.0Z",
-  "titleText": "Incidente no Automóvel Online",
-  "mainText": "A plataforma Automóvel Online foi afetada por um incidente de segurança informática. A situação, gerida pelo Instituto dos Registos e do Notariado, foi detetada e deixou os utilizadores impossibilitados de recorrer normalmente ao serviço.",
-  "redirectionUrl": "https://pplware.sapo.pt/informacao/plataforma-automovel-online-do-estado-alvo-de-incidente-de-seguranca/"
+  "uid": "urn:sha1:9873820225b0655c59fc0d1cfc68205f5f6d2469",
+  "updateDate": "2026-12-29T09:30:00.0Z",
+  "titleText": "Maior parque eólico do mundo começa a produzir",
+  "mainText": "O parque offshore Hornsea 3, situado no mar do Norte, já começou a gerar eletricidade para a rede do Reino Unido. O projeto conta com quase duzentas turbinas instaladas e atingiu agora um marco importante na produção de energia limpa.",
+  "redirectionUrl": "https://pplware.sapo.pt/motores/quase-200-turbinas-no-mar-do-norte-maior-parque-eolico-do-mundo-ja-produz-energia/"
+ },
+ {
+  "uid": "urn:sha1:7a75518b8345f00bb0e73d9698b2157de4532cac",
+  "updateDate": "2026-12-29T07:01:09.0Z",
+  "titleText": "Repsol sofre ciberataque em Portugal",
+  "mainText": "A Repsol foi alvo de um incidente de cibersegurança em território nacional que resultou na exposição de dados pessoais de clientes. A falha tecnológica permitiu a terceiros aceder a informações de quem utilizava ou pretendia contratar serviços de energia.",
+  "redirectionUrl": "https://pplware.sapo.pt/informacao/repsol-sofre-incidente-de-ciberseguranca-dados-pessoais-de-clientes-expostos/"
  }
 ]

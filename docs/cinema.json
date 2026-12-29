@@ -1,30 +1,23 @@
 [
  {
-  "uid": "urn:sha1:b2faadf4b421e321798b4ecdd042820e174351ae",
+  "uid": "urn:sha1:d795961f69d7247115cca5f80a68eaaf89f6e5ff",
+  "updateDate": "2026-12-29T12:29:54.0Z",
+  "titleText": "Novidades de Mortal Kombat 3",
+  "mainText": "Novidades sobre o filme Mortal Kombat 3 poderão surgir no início de 2027. O ator que interpreta Cole Young deixou antecipar a introdução de muitas novas personagens no projeto.",
+  "redirectionUrl": "https://www.ign.com/articles/mortal-kombat-3-movie-script-finishes-reveal-2027"
+ },
+ {
+  "uid": "urn:sha1:9d345bc62fed475b7c114ee8766f863b8202aa51",
+  "updateDate": "2026-12-29T11:42:54.0Z",
+  "titleText": "Filme de Elden Ring",
+  "mainText": "A atriz Cailee Spaeny descreveu o filme de Elden Ring como lynchian e comparou o jogo a uma pintura de Hieronymous Bosch. Ela falou sobre a sua relação de trabalho com Alex Garland, o realizador responsável pela adaptação.",
+  "redirectionUrl": "https://www.ign.com/articles/cailee-spaeny-calls-elden-ring-movie-lynchian"
+ },
+ {
+  "uid": "urn:sha1:cd8d071cfbb09f4fbbc83ea1159e97ad59e9fc59",
   "updateDate": "2026-12-27T14:00:00.0Z",
-  "titleText": "Novo filme de Bad Lieutenant",
-  "mainText": "O filme Bad Lieutenant: Tokyo tem estreia marcada para 2027. O projeto vai ser realizado por Takashi Miike, conhecido por trabalhos como Ichi the Killer e Audition.",
+  "titleText": "Bad Lieutenant Tokyo em 2027",
+  "mainText": "O filme Bad Lieutenant: Tokyo tem estreia apontada para o ano de 2027. A realização deste novo projeto da conhecida franquia está a cargo do realizador Takashi Miike.",
   "redirectionUrl": "https://www.ign.com/articles/how-did-bad-lieutenant-tokyo-become-a-34-year-old-franchise-and-why-am-i-so-excited"
- },
- {
-  "uid": "urn:sha1:e0da1fc62f8a57dddbb80359721bc616f5a3a8d6",
-  "updateDate": "2026-12-24T14:00:00.0Z",
-  "titleText": "Regresso de The Mummy",
-  "mainText": "O filme The Mummy: Book of the Dead tem estreia prevista para 2027. O projeto conta com os regressos de Brendan Fraser e Rachel Weisz aos papéis principais.",
-  "redirectionUrl": "https://www.ign.com/articles/will-the-mummy-book-of-the-dead-revive-the-romantic-blockbuster"
- },
- {
-  "uid": "urn:sha1:5fc8dc774b8cd6343f19a80345b4891dbbf09708",
-  "updateDate": "2026-12-23T19:45:49.0Z",
-  "titleText": "Trailer de Anything But Ghosts",
-  "mainText": "Foi lançado o primeiro trailer do filme Anything But Ghosts, realizado por Curry Barker. Os espectadores mais atentos já conseguiram descobrir um pequeno segredo escondido nos primeiros segundos do vídeo.",
-  "redirectionUrl": "https://www.ign.com/articles/obsession-director-curry-barkers-next-movie-anything-but-ghosts-has-a-hilarious-easter-egg-in-its-first-trailer"
- },
- {
-  "uid": "urn:sha1:d422a64ad918924fa31ae0efca1cf34afcbc2de4",
-  "updateDate": "2026-12-23T15:00:00.0Z",
-  "titleText": "Critica ao filme Werwulf",
-  "mainText": "O filme Werwulf, dirigido pelo realizador Robert Eggers, estreou recentemente nos cinemas. A produção aposta num tom de terror sombrio e artístico que promete agradar aos fãs do género.",
-  "redirectionUrl": "https://www.ign.com/articles/werwulf-review-robert-eggers"
  }
 ]
