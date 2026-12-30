@@ -1,9 +1,16 @@
 [
  {
-  "uid": "urn:sha1:4f9916bff482e4ef69082a022bf5d085cb9287c0",
+  "uid": "urn:sha1:de258aa18578791f1eba27491a3eb40d921a62d3",
+  "updateDate": "2026-12-30T10:24:09.0Z",
+  "titleText": "Filme de Elden Ring",
+  "mainText": "Foi anunciado que vamos ter um filme baseado em Elden Ring com estreia prevista para dois mil e vinte e oito. A adaptação cinematográfica está a ser desenvolvida por Alex Garland num processo de produção bastante secreto.",
+  "redirectionUrl": "https://www.ign.com/articles/everything-we-know-about-alex-garlands-elden-ring-movie-and-our-burning-questions"
+ },
+ {
+  "uid": "urn:sha1:d795961f69d7247115cca5f80a68eaaf89f6e5ff",
   "updateDate": "2026-12-29T12:29:54.0Z",
-  "titleText": "Novidades de Mortal Kombat 3 em 2027",
-  "mainText": "Novidades sobre o filme Mortal Kombat 3 poderão ser reveladas no início de 2027. O ator que interpreta Cole Young deu a entender que o projeto trará uma grande quantidade de novas personagens.",
+  "titleText": "Novidades de Mortal Kombat 3",
+  "mainText": "Surgiram indicações de que novidades sobre Mortal Kombat 3 poderão ser reveladas no início de dois mil e vinte e sete. O ator sugeriu a chegada de muitas novas personagens para esta continuação.",
   "redirectionUrl": "https://www.ign.com/articles/mortal-kombat-3-movie-script-finishes-reveal-2027"
  }
 ]
