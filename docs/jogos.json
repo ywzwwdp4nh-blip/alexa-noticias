@@ -1,16 +1,23 @@
 [
  {
-  "uid": "urn:sha1:d7ce3ca04f7fb5a7643e285e8fdcc1b04e373767",
+  "uid": "urn:sha1:c73f66371e118764fba2fd3beb37f4e27a30b9a0",
+  "updateDate": "2026-12-30T12:55:34.0Z",
+  "titleText": "A 4A Games foi banida na Rússia",
+  "mainText": "A produtora 4A Games foi declarada uma organização indesejável pelas autoridades russas. O estúdio responsável pela série de tiro em primeira pessoa Metro foi fundado na Ucrânia e está registado em Malta. O Ministério da Justiça da Rússia adicionou a empresa à sua lista de grupos proibidos.",
+  "redirectionUrl": "https://www.ign.com/articles/metro-4a-games-designated-undesirable-russian-justice-ministry"
+ },
+ {
+  "uid": "urn:sha1:6f5d93543f67e87bb5c6429474c605a124389aa1",
   "updateDate": "2026-12-29T15:38:59.0Z",
-  "titleText": "Novo adiamento para Warhammer: 40,000: Dark Heresy",
-  "mainText": "O jogo Warhammer: 40,000: Dark Heresy tem uma nova data de lançamento confirmada. O cRPG altamente antecipado sofreu um adiamento com a duração de um mês.",
+  "titleText": "Warhammer: 40,000: Dark Heresy adiado",
+  "mainText": "O jogo Warhammer: 40,000: Dark Heresy sofreu um adiamento oficial de um mês na sua data de lançamento. Este muito aguardado jogo de RPG para computador tem agora uma nova data confirmada para chegar às mãos dos jogadores.",
   "redirectionUrl": "https://www.ign.com/articles/warhammer-40000-dark-heresy-gets-new-release-date-after-month-long-delay-confirmation"
  },
  {
-  "uid": "urn:sha1:8edbf4fd1477ca85cf8a22f98b81a0e76c35f40c",
+  "uid": "urn:sha1:e433745b3e23cbd5ce7d29a9656f65c3677dfb33",
   "updateDate": "2026-12-29T11:34:51.0Z",
-  "titleText": "Rumor sobre novo jogo Pokémon gera debate",
-  "mainText": "Segundo um rumor, novas fugas de informação sobre Pokémon Winds and Waves geraram debate sobre o sistema de combate. Os dados partilhados online parecem vir de uma versão antiga do jogo.",
+  "titleText": "Fuga de informação de Pokémon",
+  "mainText": "Uma nova fuga de informação sobre Pokémon Winds and Waves gerou debate relativamente ao sistema de combate do jogo. Trata-se de um rumor vindo de ficheiros partilhados na internet durante as férias. As informações reveladas parecem contudo ter origem numa versão de desenvolvimento com vários anos de idade.",
   "redirectionUrl": "https://www.ign.com/articles/pokemon-winds-and-waves-gameplay-leak-controversy"
  }
 ]
