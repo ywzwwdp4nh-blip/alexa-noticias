@@ -1,23 +1,30 @@
 [
  {
-  "uid": "urn:sha1:fdd0e0e1307261bc71838e525c74d4e0b511fa18",
-  "updateDate": "2026-12-30T10:10:33.0Z",
-  "titleText": "Alerta do BCE após ciberataque",
-  "mainText": "O Banco Central Europeu emitiu um aviso aos subscritores das suas newsletters sobre o risco de mensagens fraudulentas. O alerta surge na sequência de um ciberataque a um fornecedor externo responsável pela distribuição de conteúdos.",
-  "redirectionUrl": "https://pplware.sapo.pt/informacao/banco-central-europeu-alerta-para-possiveis-fraudes-por-email-apos-ciberataque/"
+  "uid": "urn:sha1:74ac8dc25bba39e36ebaec10dc5ea274ca984a92",
+  "updateDate": "2026-12-31T10:28:07.0Z",
+  "titleText": "Huawei processa Governo português",
+  "mainText": "A Huawei avançou com uma ação judicial contra a Presidência do Conselho de Ministros. A tecnológica chinesa contesta a decisão do Governo de manter as restrições a fornecedores de fora da OCDE nas redes 5G em Portugal.",
+  "redirectionUrl": "https://pplware.sapo.pt/informacao/huawei-leva-governo-portugues-a-tribunal-devido-as-restricoes-impostas-ao-5g/"
  },
  {
-  "uid": "urn:sha1:f52a3c04ec30b7df2f52e822d05eff284249a828",
-  "updateDate": "2026-12-30T09:00:00.0Z",
-  "titleText": "Anthropic admite recolha de dados",
-  "mainText": "A empresa Anthropic veio a público admitir que o problema da recolha silenciosa de dados se estendeu aos dispositivos móveis. A falha foi confirmada num artigo de suporte, indicando que as aplicações oficiais continham código problemático.",
-  "redirectionUrl": "https://pplware.sapo.pt/inteligencia-artificial/claude-recolhia-dados-android-ios-anthropic-apaga-tudo/"
+  "uid": "urn:sha1:a02dccf5ca75d5c9e55959e67e95c9cd6192416e",
+  "updateDate": "2026-12-31T09:56:07.0Z",
+  "titleText": "Ciberataque na financeira em Itália",
+  "mainText": "Um ataque informático à Xchanging Italy afetou cerca de 30 empresas do setor financeiro naquele país. O incidente resultou no roubo de dados pessoais de clientes de várias entidades bancárias e gestoras de ativos.",
+  "redirectionUrl": "https://pplware.sapo.pt/internet/seguranca/ciberataque-afetou-30-instituicoes-financeiras-em-italia-ha-dados-de-clientes-roubados/"
  },
  {
-  "uid": "urn:sha1:7d34f7ad741b525ce37bd8459711bb89c2f67cdd",
-  "updateDate": "2026-12-29T23:07:27.0Z",
-  "titleText": "Vulnerabilidade em antena Starlink",
-  "mainText": "Dois estudantes universitários conseguiram assumir o controlo total de uma antena Starlink sem lhe tocar. A descoberta da grave vulnerabilidade de segurança valeu-lhes uma recompensa monetária e uma colaboração com a empresa.",
-  "redirectionUrl": "https://pplware.sapo.pt/internet/estudantes-hackearam-starlink-recompensa-spacex/"
+  "uid": "urn:sha1:bcff3a57e0db0ce5e04cb961a7a8835743b7dbbe",
+  "updateDate": "2026-12-31T09:00:23.0Z",
+  "titleText": "Segurança quântica no Android",
+  "mainText": "A Google mudou os planos iniciais e vai alargar a encriptação resistente a computadores quânticos a dispositivos com Android 12 ou superior. Esta importante atualização de segurança chega aos smartphones elegíveis já em janeiro de 2027.",
+  "redirectionUrl": "https://pplware.sapo.pt/smartphones-tablets/android/android-12-defesa-computadores-quanticos/"
+ },
+ {
+  "uid": "urn:sha1:ce5bf98223dcd087d9a2a13542bb1ea92d7a4c05",
+  "updateDate": "2026-12-30T14:28:47.0Z",
+  "titleText": "FBI investiga falha na Google",
+  "mainText": "O FBI está a investigar um ciberataque direcionado à Google que permitiu a piratas informáticos roubar código de dois modelos de inteligência artificial Gemini. A empresa tecnológica está a colaborar ativamente com as autoridades para resolver o caso.",
+  "redirectionUrl": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi"
  }
 ]

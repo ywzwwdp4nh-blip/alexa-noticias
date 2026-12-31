@@ -1,16 +1,23 @@
 [
  {
-  "uid": "urn:sha1:a8233a0145b07f1bbd60d975a6b9cc2924e25aa0",
-  "updateDate": "2026-12-30T21:11:17.0Z",
-  "titleText": "X-Men no MCU",
-  "mainText": "Um rumor aponta que o filme dos X-Men da Marvel Studios vai incluir as personagens Beast e Gambit. No entanto, o papel de Gambit não será interpretado por Channing Tatum, contando com um ator totalmente novo.",
-  "redirectionUrl": "https://www.ign.com/articles/mcu-x-men-movie-will-reportedly-feature-beast-and-gambit-but-dont-expect-channing-tatum-to-return"
+  "uid": "urn:sha1:337f15ea96a87fa2cf091fc9f3b7d7c5993f1f98",
+  "updateDate": "2026-12-31T04:50:31.0Z",
+  "titleText": "Novo filme de G.I. Joe",
+  "mainText": "Um novo relatório avança que o próximo filme de G.I. Joe, com realização de Bradley Cooper, tem estreia marcada para o ano de 2028. Esta nova aposta da produtora vai contar com o regresso de um vilão icónico da franquia.",
+  "redirectionUrl": "https://www.slashfilm.com/2360757/bradley-cooper-gi-joe-reboot-villain-cobra/"
  },
  {
-  "uid": "urn:sha1:4d6eef2a0e806a2b4deab29bf48434398b2fd93e",
-  "updateDate": "2026-12-30T10:24:09.0Z",
-  "titleText": "Filme Elden Ring",
-  "mainText": "Uma adaptação cinematográfica baseada em Elden Ring tem estreia prevista para o ano de dois mil e vinte e oito. O projeto conta com a realização de Alex Garland, mantendo o processo de filmagens bastante secreto e com poucos detalhes revelados.",
-  "redirectionUrl": "https://www.ign.com/articles/everything-we-know-about-alex-garlands-elden-ring-movie-and-our-burning-questions"
+  "uid": "urn:sha1:3da244c96e141740f84ee70649b36475b409ec85",
+  "updateDate": "2026-12-30T22:47:06.0Z",
+  "titleText": "Rumor sobre Pirates of the Caribbean 6",
+  "mainText": "Um rumor aponta que Johnny Depp está alegadamente em conversações para regressar ao papel de Jack Sparrow no filme Pirates of the Caribbean 6. A mesma fonte indica que a sua participação ao lado de Margot Robbie será mais pequena do que o habitual, mas essencial.",
+  "redirectionUrl": "https://www.ign.com/articles/pirates-of-the-caribbean-6-will-reportedly-see-johnny-depp-return-as-jack-sparrow-in-smaller-but-essential-role"
+ },
+ {
+  "uid": "urn:sha1:b8ca953e7c26cacfeed74a59919ff7288af9fdac",
+  "updateDate": "2026-12-30T21:11:17.0Z",
+  "titleText": "Rumor sobre o filme dos X-Men",
+  "mainText": "Segundo um rumor recente, o futuro filme dos X-Men integrado no Universo Cinematográfico Marvel deverá incluir as personagens Beast e Gambit. Contudo, os mesmos dados indicam que estas personagens vão ser interpretadas por novos atores.",
+  "redirectionUrl": "https://www.ign.com/articles/mcu-x-men-movie-will-reportedly-feature-beast-and-gambit-but-dont-expect-channing-tatum-to-return"
  }
 ]

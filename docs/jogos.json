@@ -1,23 +1,23 @@
 [
  {
-  "uid": "urn:sha1:c73f66371e118764fba2fd3beb37f4e27a30b9a0",
+  "uid": "urn:sha1:7da7f602e2223d9eaa7ed4153ec92f1c527d5156",
+  "updateDate": "2026-12-30T18:22:09.0Z",
+  "titleText": "Jogos do PlayStation Plus",
+  "mainText": "A PlayStation revelou os primeiros jogos gratuitos que vão chegar ao serviço PlayStation Plus em janeiro de 2027. Os jogadores já podem ficar a conhecer quais os títulos que vão integrar a subscrição no arranque do ano.",
+  "redirectionUrl": "https://www.ign.com/articles/first-playstation-plus-games-for-2027-confirmed"
+ },
+ {
+  "uid": "urn:sha1:c1c563fd10cef7572b6b0deb05f1dec3a0112e6a",
   "updateDate": "2026-12-30T12:55:34.0Z",
-  "titleText": "A 4A Games foi banida na Rússia",
-  "mainText": "A produtora 4A Games foi declarada uma organização indesejável pelas autoridades russas. O estúdio responsável pela série de tiro em primeira pessoa Metro foi fundado na Ucrânia e está registado em Malta. O Ministério da Justiça da Rússia adicionou a empresa à sua lista de grupos proibidos.",
+  "titleText": "Estúdio de Metro considerado indesejável",
+  "mainText": "A criadora da série Metro, a 4A Games, foi classificada como uma organização indesejável pelas autoridades russas. O estúdio, fundado na Ucrânia e registado em Malta, foi adicionado à lista de grupos banidos pelo Ministério da Justiça da Rússia.",
   "redirectionUrl": "https://www.ign.com/articles/metro-4a-games-designated-undesirable-russian-justice-ministry"
  },
  {
-  "uid": "urn:sha1:6f5d93543f67e87bb5c6429474c605a124389aa1",
+  "uid": "urn:sha1:139024d189ddf0ca84f605faa83926104862b0c0",
   "updateDate": "2026-12-29T15:38:59.0Z",
-  "titleText": "Warhammer: 40,000: Dark Heresy adiado",
-  "mainText": "O jogo Warhammer: 40,000: Dark Heresy sofreu um adiamento oficial de um mês na sua data de lançamento. Este muito aguardado jogo de RPG para computador tem agora uma nova data confirmada para chegar às mãos dos jogadores.",
+  "titleText": "Adiantamento ou adiamento de Warhammer",
+  "mainText": "O aguardado cRPG Warhammer 40,000: Dark Heresy recebeu uma nova data de lançamento após a confirmação de um adiamento com a duração de um mês. Os fãs terão de esperar mais algumas semanas para poderem jogar o título.",
   "redirectionUrl": "https://www.ign.com/articles/warhammer-40000-dark-heresy-gets-new-release-date-after-month-long-delay-confirmation"
- },
- {
-  "uid": "urn:sha1:e433745b3e23cbd5ce7d29a9656f65c3677dfb33",
-  "updateDate": "2026-12-29T11:34:51.0Z",
-  "titleText": "Fuga de informação de Pokémon",
-  "mainText": "Uma nova fuga de informação sobre Pokémon Winds and Waves gerou debate relativamente ao sistema de combate do jogo. Trata-se de um rumor vindo de ficheiros partilhados na internet durante as férias. As informações reveladas parecem contudo ter origem numa versão de desenvolvimento com vários anos de idade.",
-  "redirectionUrl": "https://www.ign.com/articles/pokemon-winds-and-waves-gameplay-leak-controversy"
  }
 ]
