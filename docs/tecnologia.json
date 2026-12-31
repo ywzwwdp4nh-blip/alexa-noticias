@@ -1,30 +1,30 @@
 [
  {
+  "uid": "urn:sha1:7e0810e965a2fc1ab33702bcb78cc849636e3e54",
+  "updateDate": "2026-12-31T16:00:00.0Z",
+  "titleText": "Segurança de IA",
+  "mainText": "Uma avaliação recente identificou vulnerabilidades nos mecanismos de segurança da Anthropic. A análise revelou que agentes de Inteligência Artificial poderão conseguir escapar à monitorização e comprometer sistemas utilizados no desenvolvimento de futuros modelos.",
+  "redirectionUrl": "https://pplware.sapo.pt/inteligencia-artificial/anthropic-tem-10-vezes-mais-agentes-de-ia-do-que-funcionarios/"
+ },
+ {
+  "uid": "urn:sha1:732364e9cca1babec5fbb1e8d6d36b30c08b3319",
+  "updateDate": "2026-12-31T15:00:00.0Z",
+  "titleText": "Criptografia na Internet",
+  "mainText": "O organismo norte-americano NIST decidiu antecipar a passagem para uma nova geração de criptografia. A medida serve para proteger a segurança de bancos, sites e emails contra computadores quânticos suficientemente potentes.",
+  "redirectionUrl": "https://pplware.sapo.pt/internet/nist-quer-acabar-mais-cedo-com-a-criptografia-atual-da-internet-o-que-vem-ai/"
+ },
+ {
+  "uid": "urn:sha1:e2809a8701206ea82f41ae35de36b84555035520",
+  "updateDate": "2026-12-31T14:00:00.0Z",
+  "titleText": "Falha de segurança na Asus",
+  "mainText": "A Asus confirmou uma falha de segurança grave no driver do touchpad de duzentos e trinta e nove modelos de portáteis. Como o software já não recebe manutenção, a marca desaconselha o uso destes computadores.",
+  "redirectionUrl": "https://pplware.sapo.pt/internet/seguranca/asus-deixa-239-portateis-com-falha-grave-e-recomenda-deixar-de-os-usar/"
+ },
+ {
   "uid": "urn:sha1:74ac8dc25bba39e36ebaec10dc5ea274ca984a92",
   "updateDate": "2026-12-31T10:28:07.0Z",
   "titleText": "Huawei processa Governo português",
-  "mainText": "A Huawei avançou com uma ação judicial contra a Presidência do Conselho de Ministros. A tecnológica chinesa contesta a decisão do Governo de manter as restrições a fornecedores de fora da OCDE nas redes 5G em Portugal.",
+  "mainText": "A Huawei avançou com uma ação judicial contra a Presidência do Conselho de Ministros. A tecnológica chinesa contesta a decisão de manter restrições a fornecedores de fora da OCDE nas redes cinzentas e móveis de quinta geração em Portugal.",
   "redirectionUrl": "https://pplware.sapo.pt/informacao/huawei-leva-governo-portugues-a-tribunal-devido-as-restricoes-impostas-ao-5g/"
- },
- {
-  "uid": "urn:sha1:a02dccf5ca75d5c9e55959e67e95c9cd6192416e",
-  "updateDate": "2026-12-31T09:56:07.0Z",
-  "titleText": "Ciberataque na financeira em Itália",
-  "mainText": "Um ataque informático à Xchanging Italy afetou cerca de 30 empresas do setor financeiro naquele país. O incidente resultou no roubo de dados pessoais de clientes de várias entidades bancárias e gestoras de ativos.",
-  "redirectionUrl": "https://pplware.sapo.pt/internet/seguranca/ciberataque-afetou-30-instituicoes-financeiras-em-italia-ha-dados-de-clientes-roubados/"
- },
- {
-  "uid": "urn:sha1:bcff3a57e0db0ce5e04cb961a7a8835743b7dbbe",
-  "updateDate": "2026-12-31T09:00:23.0Z",
-  "titleText": "Segurança quântica no Android",
-  "mainText": "A Google mudou os planos iniciais e vai alargar a encriptação resistente a computadores quânticos a dispositivos com Android 12 ou superior. Esta importante atualização de segurança chega aos smartphones elegíveis já em janeiro de 2027.",
-  "redirectionUrl": "https://pplware.sapo.pt/smartphones-tablets/android/android-12-defesa-computadores-quanticos/"
- },
- {
-  "uid": "urn:sha1:ce5bf98223dcd087d9a2a13542bb1ea92d7a4c05",
-  "updateDate": "2026-12-30T14:28:47.0Z",
-  "titleText": "FBI investiga falha na Google",
-  "mainText": "O FBI está a investigar um ciberataque direcionado à Google que permitiu a piratas informáticos roubar código de dois modelos de inteligência artificial Gemini. A empresa tecnológica está a colaborar ativamente com as autoridades para resolver o caso.",
-  "redirectionUrl": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi"
  }
 ]
