@@ -1,30 +1,37 @@
 [
  {
-  "uid": "urn:sha1:01954045a30c7b196deca944d258507756da0b13",
-  "updateDate": "2027-01-01T09:48:37.0Z",
-  "titleText": "Lituânia assume presidência da UE",
-  "mainText": "A Lituânia assumiu hoje a presidência rotativa da União Europeia. O país báltico escolheu o lema união na ação e ação na união para liderar os trabalhos durante os próximos seis meses.",
-  "redirectionUrl": "https://www.rtp.pt/noticias/mundo/lituania-assumiu-hoje-a-presidencia-rotativa-da-uniao-europeia_n1788879"
+  "uid": "urn:sha1:ce44e3ba479425f950b82b9c6244c533add919c7",
+  "updateDate": "2027-01-01T21:31:48.0Z",
+  "titleText": "Mortos durante tréguas",
+  "mainText": "A Ucrânia reportou seis mortos durante as tréguas de Ano Novo. No contexto deste período, a Ucrânia e a Rússia acusaram-se reciprocamente de mais de quatro mil violações das tréguas.",
+  "redirectionUrl": "https://www.rtp.pt/noticias/mundo/kiev-reporta-seis-mortos-durante-as-treguas-de-ano-novo_v1788946"
  },
  {
-  "uid": "urn:sha1:62e0fb79605ec234b267c6d64bdc1dab9a98ba7c",
-  "updateDate": "2027-01-01T09:25:18.0Z",
-  "titleText": "União Europeia proíbe gás russo",
-  "mainText": "A União Europeia iniciou a proibição de importações de gás natural liquefeito proveniente da Rússia. A medida faz parte dos esforços do bloco europeu para privar Moscovo das receitas que financiam a guerra contra a Ucrânia.",
-  "redirectionUrl": "https://www.rtp.pt/noticias/mundo/ue-inicia-proibicao-de-importacoes-de-gas-natural-liquefeito-da-russia_n1788854"
+  "uid": "urn:sha1:fb8c5feace42321904d72e8f1a9e15d20e00c05a",
+  "updateDate": "2027-01-01T21:00:20.0Z",
+  "titleText": "Apelo na mensagem de Ano Novo",
+  "mainText": "António José Seguro alertou na primeira mensagem de Ano Novo para a pobreza e os baixos rendimentos, pedindo respostas urgentes para a saúde e a habitação. O Presidente da República defendeu compromissos políticos duradouros e avisou que as famílias não podem continuar a substituir o Estado.",
+  "redirectionUrl": "https://www.rtp.pt/noticias/pais/seguro-alerta-para-limites-da-solidariedade-dos-portugueses-e-pede-compromissos-politicos-duradouros_n1788926"
  },
  {
-  "uid": "urn:sha1:1d2c868b2a4b9ea5f98662166f4c06f1a18fc420",
-  "updateDate": "2027-01-01T07:41:54.0Z",
-  "titleText": "Novo regulamento da Nacionalidade",
-  "mainText": "O novo regulamento da nacionalidade portuguesa entra hoje em vigor. A medida resulta da aplicação da lei aprovada em abril no parlamento e traz regras mais restritivas para a aquisição da nacionalidade.",
-  "redirectionUrl": "https://www.rtp.pt/noticias/pais/novo-regulamento-da-nacionalidade-entra-hoje-em-vigor_n1788855"
+  "uid": "urn:sha1:56a7de27eb8afc804fbe0e83036686c77a521169",
+  "updateDate": "2027-01-01T19:55:12.0Z",
+  "titleText": "Ciberataque à Michelin",
+  "mainText": "Uma parte dos sistemas informáticos do fabricante de pneus Michelin foi afetada por um ciberataque. O grupo francês informou que a situação pode vir a afetar a prestação de serviços.",
+  "redirectionUrl": "https://www.rtp.pt/noticias/mundo/michelin-vitima-de-ciberataque-que-pode-afetar-servicos_n1788937"
  },
  {
-  "uid": "urn:sha1:f7f6e29f9fb8f2fb60b6ab115c44d46311dc9dcc",
-  "updateDate": "2027-01-01T07:36:02.0Z",
-  "titleText": "Morreu António Damásio",
-  "mainText": "Morreu o neurocientista António Damásio aos oitenta e dois anos de idade. A figura incontornável da ciência nacional deixa um legado marcante no estudo do cérebro e da consciência.",
-  "redirectionUrl": "https://www.rtp.pt/noticias/noticiario-antena1/7h-morreu-o-neurocientista-antonio-damasio-tinha-82-anos_a1_1788859"
+  "uid": "urn:sha1:602fac4490890d47f10194c869531769536fa571",
+  "updateDate": "2027-01-01T19:37:28.0Z",
+  "titleText": "Tempestade em França",
+  "mainText": "Mais de 500 mil casas em França ficaram sem eletricidade devido à passagem da tempestade Eric. A depressão provocou chuva, ventos fortes e queda de neve nas regiões montanhosas do país.",
+  "redirectionUrl": "https://www.rtp.pt/noticias/mundo/tempestade-deixa-mais-de-meio-milhao-de-casas-sem-eletricidade-em-franca_n1788934"
+ },
+ {
+  "uid": "urn:sha1:f2857ddfc6af323ad165852d5b9a9bdd69a4e6c2",
+  "updateDate": "2027-01-01T18:36:22.0Z",
+  "titleText": "Fabrico de drones em Cuba",
+  "mainText": "Um responsável militar cubano reconheceu que Cuba estava a fabricar drones defensivos aéreos e navais nas instalações bombardeadas na segunda-feira pelos Estados Unidos. O regime cubano garantiu durante uma visita à imprensa que esses drones não tinham capacidade ofensiva.",
+  "redirectionUrl": "https://www.rtp.pt/noticias/mundo/cuba-reconhece-fabrico-de-drones-defensivos-em-instalacoes-bombardeadas-pelos-eua_n1788932"
  }
 ]

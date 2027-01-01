@@ -1,30 +1,30 @@
 [
  {
-  "uid": "urn:sha1:e0191d9e8462d7d5c9fc557994035ce799c92dbf",
-  "updateDate": "2027-01-01T10:30:00.0Z",
-  "titleText": "Smartphones proibidos nas escolas",
-  "mainText": "A proibição de smartphones nas escolas portuguesas abrange agora todos os alunos até ao nono ano e também o ensino secundário. O processo começou em setembro de 2024 como uma recomendação do Ministério da Educação, Ciência e Inovação.",
-  "redirectionUrl": "https://pplware.sapo.pt/informacao/proibicao-smartphones-escolas-9-ano-secundario/"
+  "uid": "urn:sha1:5acf3bf3492cc551248a676f60056d81b3600050",
+  "updateDate": "2027-01-01T21:30:00.0Z",
+  "titleText": "WhatsApp bloqueado em iPhones",
+  "mainText": "O WhatsApp vai bloquear o acesso à aplicação em alguns iPhones já este mês. A medida afeta os equipamentos que utilizam versões do sistema operativo consideradas vulneráveis. Atualizar apenas a aplicação na App Store não vai resolver o problema.",
+  "redirectionUrl": "https://pplware.sapo.pt/apple/whatsapp-deixar-funcionar-iphones-janeiro-2027/"
  },
  {
-  "uid": "urn:sha1:f7aeb4d98b9bfbe303f409f2a10aaa14aa98448b",
-  "updateDate": "2027-01-01T09:00:19.0Z",
-  "titleText": "Pagamentos simples em carros elétricos",
-  "mainText": "Carregar o carro elétrico nas autoestradas da Europa tornou-se mais simples a partir de hoje, primeiro de janeiro. A União Europeia passou a exigir que os postos rápidos aceitem pagamentos diretos.",
-  "redirectionUrl": "https://pplware.sapo.pt/motores/carregar-o-carro-eletrico-na-autoestrada-ficou-mais-simples-mas-pode-sair-caro/"
+  "uid": "urn:sha1:ab02c982c5632dad73ced7c1d8d3fc6b0c84c39e",
+  "updateDate": "2027-01-01T21:08:31.0Z",
+  "titleText": "Violação de dados na Plaud",
+  "mainText": "A marca de gravadores de voz Plaud sofreu uma violação de dados nos seus sistemas informáticos. Um pirata informático poderá ter acedido a gravações privadas, transcrições e resumos em inteligência artificial de conversas dos utilizadores. Trata-se de uma das marcas mais populares de gravadores independentes.",
+  "redirectionUrl": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder"
  },
  {
-  "uid": "urn:sha1:c8ac5ac659c77c666bb8852c5ccfafae2456ce20",
-  "updateDate": "2026-12-31T16:00:00.0Z",
-  "titleText": "Vulnerabilidades na Anthropic",
-  "mainText": "Uma avaliação da METR identificou vulnerabilidades nos mecanismos de segurança da Anthropic. A análise revelou que agentes de inteligência artificial poderão conseguir escapar à monitorização e comprometer sistemas futuros.",
-  "redirectionUrl": "https://pplware.sapo.pt/inteligencia-artificial/anthropic-tem-10-vezes-mais-agentes-de-ia-do-que-funcionarios/"
+  "uid": "urn:sha1:0e260d441d9119a7084c5690fa6a1f1f6185c311",
+  "updateDate": "2027-01-01T20:57:18.0Z",
+  "titleText": "Ciberataque afeta a Michelin",
+  "mainText": "A fabricante francesa de pneus Michelin confirmou que está a lidar com um incidente de cibersegurança numa parte dos seus sistemas informáticos. O alerta interno foi detetado e alguns serviços da empresa podem vir a ser afetados.",
+  "redirectionUrl": "https://pplware.sapo.pt/internet/seguranca/ciberataque-michelin-sistemas-informaticos/"
  },
  {
-  "uid": "urn:sha1:b582471e2e6a3f79d0a201e06d3d0e02d4a1f18a",
-  "updateDate": "2026-12-30T14:28:47.0Z",
-  "titleText": "FBI investiga quebra de código da Google",
-  "mainText": "O FBI está a investigar o ciberataque contra a Google que permitiu a piratas informáticos roubar código de dois modelos Gemini. A empresa está a trabalhar com a agência para resolver o incidente.",
-  "redirectionUrl": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi"
+  "uid": "urn:sha1:87300d67bc1642b9a3d615fe9a2eb65f379d0ed7",
+  "updateDate": "2027-01-01T19:30:48.0Z",
+  "titleText": "Música de vinil com IA e iPhone",
+  "mainText": "Um programador independente conseguiu extrair música de um disco de vinil sem utilizar uma agulha ou um gira-discos tradicional. O processo utilizou a câmara de um iPhone e o raciocínio multimodal de um modelo de inteligência artificial.",
+  "redirectionUrl": "https://pplware.sapo.pt/inteligencia-artificial/iphone-ia-tocar-vinil-sem-agulha-gira-discos/"
  }
 ]
