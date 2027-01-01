@@ -1,23 +1,30 @@
 [
  {
-  "uid": "urn:sha1:a2ca764184992e924f054baa3831a6fc0f3302fe",
+  "uid": "urn:sha1:7f599efecf796934d3143416c6eac09392410f21",
+  "updateDate": "2026-12-31T10:38:49.0Z",
+  "titleText": "Filme de Robert Eggers banido na Índia",
+  "mainText": "O filme Werwulf, da autoria de Robert Eggers, foi proibido pela comissão de censura da Índia. A decisão terá sido tomada devido a conteúdos que retratam canibalismo e satanismo, impedindo a exibição comercial desta produção nos cinemas daquele país.",
+  "redirectionUrl": "https://www.ign.com/articles/werwulf-refused-certification-in-india"
+ },
+ {
+  "uid": "urn:sha1:b99906d0f1ea570eff157c43cce9e69eaa5d617f",
   "updateDate": "2026-12-31T04:50:31.0Z",
-  "titleText": "Reboot de G.I. Joe",
-  "mainText": "Segundo um novo relatório, o próximo reboot de G.I. Joe realizado por Bradley Cooper vai contar com o regresso de um icónico vilão da franquia. O filme tem estreia marcada para o ano de dois mil e vinte e oito.",
+  "titleText": "Vilão de regresso em G.I. Joe",
+  "mainText": "O próximo filme de G.I. Joe, realizado por Bradley Cooper, contará com o regresso de um icónico antagonista da saga. A produção deste novo projeto está atualmente em desenvolvimento com uma data de estreia prevista para o ano de 2028.",
   "redirectionUrl": "https://www.slashfilm.com/2360757/bradley-cooper-gi-joe-reboot-villain-cobra/"
  },
  {
-  "uid": "urn:sha1:3da244c96e141740f84ee70649b36475b409ec85",
+  "uid": "urn:sha1:815877602f83791fcc10db51cf9b8a8a21e589e0",
   "updateDate": "2026-12-30T22:47:06.0Z",
-  "titleText": "Rumor sobre Pirates of the Caribbean 6",
-  "mainText": "Segundo um rumor, Johnny Depp está alegadamente em conversações para regressar como Jack Sparrow em Pirates of the Caribbean 6. A personagem deverá ter um papel mais pequeno, mas essencial ao lado de Margot Robbie.",
+  "titleText": "Rumor sobre Johnny Depp em Pirates of the Caribbean 6",
+  "mainText": "Corre o rumor de que Johnny Depp poderá regressar ao papel de Jack Sparrow no sexto filme da saga Pirates of the Caribbean. De acordo com informações recentes, o ator estaria em negociações para participar ao lado de Margot Robbie, embora numa função menor e essencial.",
   "redirectionUrl": "https://www.ign.com/articles/pirates-of-the-caribbean-6-will-reportedly-see-johnny-depp-return-as-jack-sparrow-in-smaller-but-essential-role"
  },
  {
-  "uid": "urn:sha1:3ee97fbecd0eaeb7362a4eabc0b7ee790c5d593d",
+  "uid": "urn:sha1:32a9ec6076be7548539b5b137f76c44c90c5f48c",
   "updateDate": "2026-12-30T21:11:17.0Z",
-  "titleText": "Rumor sobre filme dos X-Men",
-  "mainText": "Um rumor indica que o filme dos X-Men do universo cinematográfico da Marvel vai incluir as personagens Beast e Gambit. No entanto, fontes apontam que Channing Tatum não deverá regressar para o papel.",
+  "titleText": "Personagens no novo filme dos X-Men",
+  "mainText": "Rumores indicam que as personagens Beast e Gambit deverão integrar o elenco do futuro filme dos X-Men produzido pela Marvel Studios. Contudo, é pouco provável o regresso de Channing Tatum, sendo esperado que estes papéis sejam entregues a novos atores para esta produção.",
   "redirectionUrl": "https://www.ign.com/articles/mcu-x-men-movie-will-reportedly-feature-beast-and-gambit-but-dont-expect-channing-tatum-to-return"
  }
 ]
