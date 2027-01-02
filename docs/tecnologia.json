@@ -1,30 +1,30 @@
 [
  {
-  "uid": "urn:sha1:5acf3bf3492cc551248a676f60056d81b3600050",
+  "uid": "urn:sha1:e1371baa1b8f3f4bd145aa8027c011ab1436b583",
+  "updateDate": "2027-01-02T12:00:07.0Z",
+  "titleText": "Atualizações do Office no macOS",
+  "mainText": "A Microsoft avisou os utilizadores do Office no macOS que precisam de agir até 31 de janeiro. Quem não cumprir este prazo vai deixar de receber atualizações importantes para o software nos computadores da Apple.",
+  "redirectionUrl": "https://pplware.sapo.pt/apple/office-no-macos-microsoft-autoupdate-4-87-31-janeiro-2027/"
+ },
+ {
+  "uid": "urn:sha1:3b441eb365ecd4feb5222f4c4e49e7f797b6abc9",
+  "updateDate": "2027-01-02T08:00:42.0Z",
+  "titleText": "Nova rede em Portugal",
+  "mainText": "A chegada da Livercom ao mercado português das telecomunicações está prevista para 25 de janeiro. Foram agora reveladas informações sobre a infraestrutura, apontando que a Orange e a NOS poderão desempenhar um papel fundamental.",
+  "redirectionUrl": "https://pplware.sapo.pt/internet/livercom-portugal-orange-nos-roaming/"
+ },
+ {
+  "uid": "urn:sha1:81e9e2ccb0720ed6c6b27c18a022a781d5f66335",
   "updateDate": "2027-01-01T21:30:00.0Z",
-  "titleText": "WhatsApp bloqueado em iPhones",
-  "mainText": "O WhatsApp vai bloquear o acesso à aplicação em alguns iPhones já este mês. A medida afeta os equipamentos que utilizam versões do sistema operativo consideradas vulneráveis. Atualizar apenas a aplicação na App Store não vai resolver o problema.",
+  "titleText": "WhatsApp em iPhones antigos",
+  "mainText": "O WhatsApp vai bloquear o acesso à aplicação em alguns iPhones já durante este mês de janeiro. A medida afeta os equipamentos que utilizam versões do sistema operativo consideradas vulneráveis.",
   "redirectionUrl": "https://pplware.sapo.pt/apple/whatsapp-deixar-funcionar-iphones-janeiro-2027/"
  },
  {
-  "uid": "urn:sha1:ab02c982c5632dad73ced7c1d8d3fc6b0c84c39e",
-  "updateDate": "2027-01-01T21:08:31.0Z",
-  "titleText": "Violação de dados na Plaud",
-  "mainText": "A marca de gravadores de voz Plaud sofreu uma violação de dados nos seus sistemas informáticos. Um pirata informático poderá ter acedido a gravações privadas, transcrições e resumos em inteligência artificial de conversas dos utilizadores. Trata-se de uma das marcas mais populares de gravadores independentes.",
-  "redirectionUrl": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder"
- },
- {
-  "uid": "urn:sha1:0e260d441d9119a7084c5690fa6a1f1f6185c311",
+  "uid": "urn:sha1:ec526208183470eb25faa6058a2c61b98ef61ac8",
   "updateDate": "2027-01-01T20:57:18.0Z",
-  "titleText": "Ciberataque afeta a Michelin",
-  "mainText": "A fabricante francesa de pneus Michelin confirmou que está a lidar com um incidente de cibersegurança numa parte dos seus sistemas informáticos. O alerta interno foi detetado e alguns serviços da empresa podem vir a ser afetados.",
+  "titleText": "Ciberataque na Michelin",
+  "mainText": "A Michelin confirmou que está a lidar com um incidente de cibersegurança em parte dos seus sistemas informáticos. A fabricante francesa de pneus detetou o problema num domingo à noite e avisa que alguns serviços podem ser afetados.",
   "redirectionUrl": "https://pplware.sapo.pt/internet/seguranca/ciberataque-michelin-sistemas-informaticos/"
- },
- {
-  "uid": "urn:sha1:87300d67bc1642b9a3d615fe9a2eb65f379d0ed7",
-  "updateDate": "2027-01-01T19:30:48.0Z",
-  "titleText": "Música de vinil com IA e iPhone",
-  "mainText": "Um programador independente conseguiu extrair música de um disco de vinil sem utilizar uma agulha ou um gira-discos tradicional. O processo utilizou a câmara de um iPhone e o raciocínio multimodal de um modelo de inteligência artificial.",
-  "redirectionUrl": "https://pplware.sapo.pt/inteligencia-artificial/iphone-ia-tocar-vinil-sem-agulha-gira-discos/"
  }
 ]
